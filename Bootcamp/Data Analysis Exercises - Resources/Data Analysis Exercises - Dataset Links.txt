@@ -1,0 +1,5 @@
+1. Time Series Practice Dataset - https://www.kaggle.com/datasets/samuelcortinhas/time-series-practice-dataset
+2. Text Generator dataset - https://www.kaggle.com/datasets/ashishpandey2062/next-word-predictor-text-generator-dataset?utm_source=chatgpt.com
+3. Synthetic Cybersecurity Logs for Anomaly Detection - https://www.kaggle.com/datasets/fcwebdev/synthetic-cybersecurity-logs-for-anomaly-detection?utm_source=chatgpt.com
+4. Wildfire Prediction Dataset (Satellite Images) - https://www.kaggle.com/datasets/abdelghaniaaba/wildfire-prediction-dataset
+5. Credit Card Fraud Detection - https://www.kaggle.com/datasets/mishra5001/credit-card
